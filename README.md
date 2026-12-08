@@ -68,6 +68,7 @@
 | 52 | [@chinchang](https://github.com/chinchang)/[**IsoBlocks**](https://github.com/chinchang/IsoBlocks) | A library to create eye-candy isometric texts. | [:arrow_upper_right:](http://kushagragour.in/lab/isoblocks/) |
 | 46 | [@arvindr21](https://github.com/arvindr21)/[**vTak**](https://github.com/arvindr21/vTak) | A Desktop based Chat app with node-webkit, Firebase and Angularjs |  |
 | 44 | [@arvindr21](https://github.com/arvindr21)/[**jsTree-directive**](https://github.com/arvindr21/jsTree-directive) | An Angular Directive for jsTree. Docs : | [:arrow_upper_right:](http://jstree-directive.herokuapp.com/) |
+| 42 | [@Posnic](https://github.com/Posnic)/[**POS**](https://github.com/Posnic/POS) | Free offline-first open source POS and billing software for retail and restaurants. | [:arrow_upper_right:](https://www.posnic.com/) |
 | 41 | [@arvindr21](https://github.com/arvindr21)/[**BucketListApp**](https://github.com/arvindr21/BucketListApp) | BucketListApp | [:arrow_upper_right:](http://arvindr21.github.io/BucketListApp/) |
 | 41 | [@arvindr21](https://github.com/arvindr21)/[**pi_livestreaming**](https://github.com/arvindr21/pi_livestreaming) | Raspberry Pi, Camera and Node.js – Live Streaming with Websockets #IoT | [:arrow_upper_right:](http://thejackalofjavascript.com/rpi-live-streaming) |
 | 39 | [@shijuvar](https://github.com/shijuvar)/[**EFMVC.Azure**](https://github.com/shijuvar/EFMVC.Azure) | Extending the EFMVC app for adding Windows Azure specific features |  |
