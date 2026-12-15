@@ -912,6 +912,7 @@
 | 2 | [@axitkhurana](https://github.com/axitkhurana)/[**Download-Softwares**](https://github.com/axitkhurana/Download-Softwares) | [deprecated] Download Softwares application is currently under development for IIT Roorkee's intranet, for sharing and downloading free software under Information Management Group. | [:arrow_upper_right:](IITR Intranet) |
 | 2 | [@amitu](https://github.com/amitu)/[**django-encrypted-id**](https://github.com/amitu/django-encrypted-id) | Encrypted IDs for Django Models |  |
 | 2 | [@abhikandoi2000](https://github.com/abhikandoi2000)/[**lyricsparser**](https://github.com/abhikandoi2000/lyricsparser) | Simple parser to parse lyrics from Lyrics.com |  |
+| 1 | [@uniqueopensource](https://github.com/uniqueopensource)/[**envbridge**](https://github.com/uniqueopensource/envbridge) | Convert Python notebooks for Colab, Kaggle, Jupyter and VS Code. | [:arrow_upper_right:](https://uniqueoss.com/docs/envbridge) |
 
 ### R #
 

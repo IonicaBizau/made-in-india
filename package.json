@@ -5093,6 +5093,12 @@
               "[@abhikandoi2000](https://github.com/abhikandoi2000)/[**lyricsparser**](https://github.com/abhikandoi2000/lyricsparser)",
               "Simple parser to parse lyrics from Lyrics.com",
               ""
+            ],
+            [
+              "1",
+              "[@uniqueopensource](https://github.com/uniqueopensource)/[**envbridge**](https://github.com/uniqueopensource/envbridge)",
+              "Convert Python notebooks for Colab, Kaggle, Jupyter and VS Code.",
+              "[:arrow_upper_right:](https://uniqueoss.com/docs/envbridge)"
             ]
           ]
         }
