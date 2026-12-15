@@ -1205,6 +1205,12 @@
               "[@dineshkummarc](https://github.com/dineshkummarc)/[**MacLeopardDesktop**](https://github.com/dineshkummarc/MacLeopardDesktop)",
               "MacLeopardDesktop is a Linux, Macintosh Look alike UI for Websites using javascript, Jquery and CSS3",
               ""
+            ],
+            [
+              "2",
+              "[@uniqueopensource](https://github.com/uniqueopensource)/[**project-ready**](https://github.com/uniqueopensource/project-ready)",
+              "Check a project's dependencies, Node.js version and environment setup from the terminal.",
+              "[:arrow_upper_right:](https://uniqueoss.com/docs/project-ready)"
             ]
           ]
         }

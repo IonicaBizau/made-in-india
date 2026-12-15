@@ -224,6 +224,7 @@
 | 2 | [@dineshkummarc](https://github.com/dineshkummarc)/[**iisnode-boilerplate**](https://github.com/dineshkummarc/iisnode-boilerplate) | Um template de website pronto para usar com node-service, que torna o desenvolvimento web ABSURDAMENTE rápido. Copy-Paste-Run. Contempla os arquivos HTML, CSS e JS mais usados e com as melhores práticas |  |
 | 2 | [@chinchang](https://github.com/chinchang)/[**cssconf-asia**](https://github.com/chinchang/cssconf-asia) | My slides and game source for CSSConf.Asia '14 | [:arrow_upper_right:](http://kushagragour.in/cssconfasia/) |
 | 2 | [@dineshkummarc](https://github.com/dineshkummarc)/[**MacLeopardDesktop**](https://github.com/dineshkummarc/MacLeopardDesktop) | MacLeopardDesktop is a Linux, Macintosh Look alike UI for Websites using javascript, Jquery and CSS3 |  |
+| 2 | [@uniqueopensource](https://github.com/uniqueopensource)/[**project-ready**](https://github.com/uniqueopensource/project-ready) | Check a project's dependencies, Node.js version and environment setup from the terminal. | [:arrow_upper_right:](https://uniqueoss.com/docs/project-ready) |
 
 ### Java #
 
