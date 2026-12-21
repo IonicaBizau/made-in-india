@@ -913,6 +913,7 @@
 | 2 | [@amitu](https://github.com/amitu)/[**django-encrypted-id**](https://github.com/amitu/django-encrypted-id) | Encrypted IDs for Django Models |  |
 | 2 | [@abhikandoi2000](https://github.com/abhikandoi2000)/[**lyricsparser**](https://github.com/abhikandoi2000/lyricsparser) | Simple parser to parse lyrics from Lyrics.com |  |
 | 1 | [@uniqueopensource](https://github.com/uniqueopensource)/[**envbridge**](https://github.com/uniqueopensource/envbridge) | Convert Python notebooks for Colab, Kaggle, Jupyter and VS Code. | [:arrow_upper_right:](https://uniqueoss.com/docs/envbridge) |
+| 0 | [@AshayK003](https://github.com/AshayK003)/[**indian-test-data-fixtures**](https://github.com/AshayK003/indian-test-data-fixtures) | Checksum-valid synthetic PAN, GSTIN, IFSC, Aadhaar-format & more — generators, validators & test vectors. Stdlib-only Python. |  |
 
 ### R #
 
