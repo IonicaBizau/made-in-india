@@ -5099,6 +5099,12 @@
               "[@uniqueopensource](https://github.com/uniqueopensource)/[**envbridge**](https://github.com/uniqueopensource/envbridge)",
               "Convert Python notebooks for Colab, Kaggle, Jupyter and VS Code.",
               "[:arrow_upper_right:](https://uniqueoss.com/docs/envbridge)"
+            ],
+            [
+              "0",
+              "[@AshayK003](https://github.com/AshayK003)/[**indian-test-data-fixtures**](https://github.com/AshayK003/indian-test-data-fixtures)",
+              "Checksum-valid synthetic PAN, GSTIN, IFSC, Aadhaar-format & more — generators, validators & test vectors. Stdlib-only Python.",
+              ""
             ]
           ]
         }
